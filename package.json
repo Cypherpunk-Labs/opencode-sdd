@@ -1,0 +1,42 @@
+{
+  "name": "opencode-workflows",
+  "version": "1.0.0",
+  "description": "Reusable workflow templates for opencode AI coding agent",
+  "main": "index.js",
+  "scripts": {
+    "install": "bash install.sh",
+    "install:verbose": "bash install.sh --verbose",
+    "test": "echo 'No tests specified' && exit 0",
+    "lint": "echo 'No linter configured' && exit 0"
+  },
+  "keywords": [
+    "opencode",
+    "workflow",
+    "agile",
+    "refactoring",
+    "templates",
+    "agent"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/anomalyco/opencode-workflows"
+  },
+  "bugs": {
+    "url": "https://github.com/anomalyco/opencode-workflows/issues"
+  },
+  "homepage": "https://github.com/anomalyco/opencode-workflows",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "os": [
+    "darwin",
+    "linux",
+    "win32"
+  ],
+  "categories": [
+    "Developer Tools",
+    "Templates"
+  ]
+}
